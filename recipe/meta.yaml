@@ -3,7 +3,7 @@
 
 package:
   name: r-learnr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 41969b8fd7814773780940962ae2c631df365e883c0ec5248d8a0d6eee02c742
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
